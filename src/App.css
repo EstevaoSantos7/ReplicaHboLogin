@@ -3,4 +3,212 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+  background: linear-gradient(to bottom, #1a1a1a, #000000);
+
+}
+
+header {
+  position: sticky;
+  top: 0;
+
+  nav {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 15px 40px;
+    width: 100%;
+    /* background: #000; */
+    justify-content: space-between;
+
+    .image {
+      width: 80px;
+    }
+
+    .cadastro {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 600;
+      transition: all 0.5s;
+
+      &:hover {
+        transform: translateY(-6px);
+        text-shadow: #fff 1px 0px 1px;
+      }
+    }
+  }
+}
+
+.containerConteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+
+  .entrar {
+    color: #ffff;
+    font-weight: 700;
+    font-size: 35px;
+  }
+
+  .msgBoba {
+    color: #ffff;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  form {
+    width: 43%;
+    padding: 60px;
+    background-color: rgba(37, 37, 37, 0.85);
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    border-radius: 8px;
+
+    .email {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      label {
+        color: #fff;
+        font-size: 20px;
+        font-weight: 500;
+        width: 100%;
+      }
+
+      input {
+        background: transparent;
+        border: 1px solid #ffefef;
+        padding: 14px;
+        border-radius: 4px;
+      }
+    }
+
+    .botaoContinuar {
+      border-radius: 8px;
+      padding: 10px;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      color: #000;
+      background-color: #c2c2c2;
+      width: 40%;
+      text-align: center;
+      transition: all 0.5s;
+
+      &:hover {
+        background-color: #fff;
+      }
+    }
+  }
+
+  .caixaInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 38%;
+    gap: 10px;
+
+    h3 {
+      font-size: 24px;
+      letter-spacing: 1px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    span {
+      text-align: justify;
+color: #fff;
+
+      a {
+        cursor: pointer;
+        text-decoration: underline;
+        color: #4e8fde;
+        font-weight: 800;
+      }
+    }
+  }
+
+  .linkzin {
+    color: #4e8fde;
+    font-weight: 700;
+  }
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  padding: 35px;
+  justify-content: space-between;
+
+  .leftCaixa {
+    width: 60%;
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+    justify-content: center;
+
+    .icons {
+
+      display: flex;
+      flex-direction: row;
+      gap: 22px;
+
+      .icon {
+        color: inherit;
+        transition: all 0.5s;
+        color:#808080;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+
+    .termos {
+      font-size: 15px;
+      font-weight: 500;
+      color: rgb(128, 128, 128);
+
+    }
+  }
+
+  .rigthCaixa {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    width: 80%;
+    align-items: center;
+
+    a {
+      color: rgb(128, 128, 128);
+      font-weight: 700;
+      height: auto;
+      text-decoration: none;
+      font-size: 14px;
+      transition: all 0.5s;
+
+      &:hover {
+        color: #fff;
+        transform: translateY(-2px);
+      }
+    }
+  }
+}
+
+.botaoSms {
+  cursor: pointer;
+  position: fixed;
+  right: 10px;
+  border-radius: 50%;
+  background-color: #515357;
+  padding: 15px;
+  bottom: 20px;
 }
